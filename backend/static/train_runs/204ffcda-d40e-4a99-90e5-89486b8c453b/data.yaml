@@ -1,0 +1,6 @@
+path: static/datasets\1c7d23f7-5f99-490a-8bbe-a685d2b81652
+train: images
+val: images
+
+nc: 2
+names: ['0:person', '1:w']

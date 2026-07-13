@@ -1,0 +1,72 @@
+{
+  "ebd66ed5-92b3-4d08-a2c0-88e24520dcff": {
+    "id": "ebd66ed5-92b3-4d08-a2c0-88e24520dcff",
+    "name": "xunl",
+    "status": "completed",
+    "progress": 100,
+    "message": "训练完成！模型已自动上传：xunl_best.pt",
+    "config": {
+      "dataset_id": "1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+      "dataset_path": "static/datasets\\1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+      "pretrained_model": "yolov8n.pt",
+      "epochs": 10,
+      "batch_size": 8,
+      "image_size": 320,
+      "learning_rate": 0.01,
+      "device": "cpu",
+      "project_name": "xunl",
+      "classes": [
+        "0:person",
+        "1:w"
+      ]
+    },
+    "create_time": "2026-07-04 09:50:37",
+    "start_time": "2026-07-04 09:50:37",
+    "end_time": "2026-07-04 09:50:55",
+    "results": {
+      "model_name": "xunl_best.pt",
+      "upload_success": true,
+      "message": "模型 xunl_best.pt 已上传到模型管理"
+    },
+    "current_epoch": 10,
+    "total_epochs": 10,
+    "loss": {},
+    "current_iter": 0,
+    "total_iter": 0
+  },
+  "204ffcda-d40e-4a99-90e5-89486b8c453b": {
+    "id": "204ffcda-d40e-4a99-90e5-89486b8c453b",
+    "name": "xun",
+    "status": "completed",
+    "progress": 100,
+    "message": "训练完成！模型已自动上传：xun_best.pt",
+    "config": {
+      "dataset_id": "1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+      "dataset_path": "static/datasets\\1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+      "pretrained_model": "yolov8n.pt",
+      "epochs": 20,
+      "batch_size": 4,
+      "image_size": 320,
+      "learning_rate": 0.001,
+      "device": "cpu",
+      "project_name": "xun",
+      "classes": [
+        "0:person",
+        "1:w"
+      ]
+    },
+    "create_time": "2026-07-04 15:10:32",
+    "start_time": "2026-07-04 15:10:32",
+    "end_time": "2026-07-04 15:10:56",
+    "results": {
+      "model_name": "xun_best.pt",
+      "upload_success": true,
+      "message": "模型 xun_best.pt 已上传到模型管理"
+    },
+    "current_epoch": 20,
+    "total_epochs": 20,
+    "loss": {},
+    "current_iter": 0,
+    "total_iter": 0
+  }
+}

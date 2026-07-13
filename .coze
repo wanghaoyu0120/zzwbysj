@@ -1,0 +1,10 @@
+[project]
+requires = ["nodejs-24", "python-3.12"]
+
+[dev]
+build = ["bash", "-c", "cd /workspace/projects/frontend && pnpm install && pnpm run build && cd /workspace/projects/backend && pip install -r requirements.txt"]
+run = ["bash", "-c", "cd /workspace/projects/backend && DEPLOY_RUN_PORT=${DEPLOY_RUN_PORT:-5000} python -c \"import uvicorn; uvicorn.run('main:app', host='0.0.0.0', port=int(__import__('os').environ.get('DEPLOY_RUN_PORT','5000')))\""]
+
+[deploy]
+build = ["bash", "-c", "cd /workspace/projects/frontend && pnpm install && pnpm run build && cd /workspace/projects/backend && pip install -r requirements.txt"]
+run = ["bash", "-c", "cd /workspace/projects/backend && python -c \"import uvicorn; uvicorn.run('main:app', host='0.0.0.0', port=int(__import__('os').environ.get('DEPLOY_RUN_PORT','5000')))\""]

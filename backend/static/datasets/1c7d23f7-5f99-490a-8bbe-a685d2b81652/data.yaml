@@ -1,0 +1,8 @@
+# YOLO Dataset Configuration
+path: .
+train: images
+val: images
+
+# Classes
+nc: 2
+names: ['0:person', '1:w']

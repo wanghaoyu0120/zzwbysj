@@ -1,0 +1,8 @@
+# YOLO Dataset Configuration
+path: .
+train: images
+val: images
+
+# Classes
+nc: 1
+names: ['0:contamination']

@@ -1,0 +1,187 @@
+{
+  "b1a9a3b3-6501-4b40-acef-ae8f64313bdb": {
+    "id": "b1a9a3b3-6501-4b40-acef-ae8f64313bdb",
+    "name": "xilian",
+    "path": "static/datasets\\b1a9a3b3-6501-4b40-acef-ae8f64313bdb",
+    "image_count": 31,
+    "label_count": 33,
+    "size": 11291681,
+    "create_time": "2026-06-26 11:38:02",
+    "classes": [
+      "car",
+      "xilian",
+      "kaitou"
+    ],
+    "images": [
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_0.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_0.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_0.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_1.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_1.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_1.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_10.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_10.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_10.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_11.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_11.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_11.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_12.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_12.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_12.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_13.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_13.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_13.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_14.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_14.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_14.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_15.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_15.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_15.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_16.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_16.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_16.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_17.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_17.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_17.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_18.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_18.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_18.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_19.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_19.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_19.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_2.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_2.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_2.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_20.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_20.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_20.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_21.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_21.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_21.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_22.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_22.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_22.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_23.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_23.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_23.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_24.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_24.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_24.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_25.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_25.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_25.jpg"
+      },
+      {
+        "name": "frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_26.jpg",
+        "path": "images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_26.jpg",
+        "url": "/static/datasets/b1a9a3b3-6501-4b40-acef-ae8f64313bdb/images\\frame_5b92d052-02c5-42c7-9b29-a21995bb81b4_26.jpg"
+      }
+    ]
+  },
+  "1c7d23f7-5f99-490a-8bbe-a685d2b81652": {
+    "id": "1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+    "name": "dataset (5)",
+    "path": "static/datasets\\1c7d23f7-5f99-490a-8bbe-a685d2b81652",
+    "image_count": 2,
+    "label_count": 2,
+    "size": 2932631,
+    "create_time": "2026-07-03 09:20:32",
+    "classes": [
+      "0:person",
+      "1:w"
+    ],
+    "images": [
+      {
+        "name": "d99be961a183d598e43bb6159467a500.png",
+        "path": "images\\d99be961a183d598e43bb6159467a500.png",
+        "url": "/static/datasets/1c7d23f7-5f99-490a-8bbe-a685d2b81652/images\\d99be961a183d598e43bb6159467a500.png"
+      },
+      {
+        "name": "QQ_1782462550212.png",
+        "path": "images\\QQ_1782462550212.png",
+        "url": "/static/datasets/1c7d23f7-5f99-490a-8bbe-a685d2b81652/images\\QQ_1782462550212.png"
+      }
+    ]
+  },
+  "07fe2221-d523-4d23-8906-5b93ac1f831e": {
+    "id": "07fe2221-d523-4d23-8906-5b93ac1f831e",
+    "name": "dataset (6)",
+    "path": "static/datasets\\07fe2221-d523-4d23-8906-5b93ac1f831e",
+    "image_count": 6,
+    "label_count": 1,
+    "size": 671927,
+    "create_time": "2026-07-04 15:10:01",
+    "classes": [
+      "0:contamination"
+    ],
+    "images": [
+      {
+        "name": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_0.jpg",
+        "path": "images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_0.jpg",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_0.jpg"
+      },
+      {
+        "name": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_1.jpg",
+        "path": "images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_1.jpg",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_1.jpg"
+      },
+      {
+        "name": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_2.jpg",
+        "path": "images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_2.jpg",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_2.jpg"
+      },
+      {
+        "name": "pill_ginseng_contamination_006.png",
+        "path": "images\\pill_ginseng_contamination_006.png",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\pill_ginseng_contamination_006.png"
+      },
+      {
+        "name": "pill_ginseng_contamination_007.png",
+        "path": "images\\pill_ginseng_contamination_007.png",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\pill_ginseng_contamination_007.png"
+      },
+      {
+        "name": "pill_ginseng_contamination_012.png",
+        "path": "images\\pill_ginseng_contamination_012.png",
+        "url": "/static/datasets/07fe2221-d523-4d23-8906-5b93ac1f831e/images\\pill_ginseng_contamination_012.png"
+      }
+    ]
+  }
+}

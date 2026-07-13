@@ -1,0 +1,16 @@
+# 基于大模型与YOLO多介质检测的智能交互平台 - 后端依赖
+# 安装命令: pip install -r requirements.txt
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-multipart>=0.0.20
+httpx>=0.28.0
+itsdangerous>=2.2.0
+apscheduler>=3.10.0
+
+# YOLO推理+训练依赖 (训练需要额外安装GPU版torch)
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0
+Pillow>=11.0.0
+numpy>=1.26.0
+PyYAML>=6.0

@@ -1,0 +1,1219 @@
+{
+  "f9eb8f89-24f9-4bf5-a982-07679f533bb4": {
+    "id": "f9eb8f89-24f9-4bf5-a982-07679f533bb4",
+    "filename": "34772.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/f9eb8f89-24f9-4bf5-a982-07679f533bb4.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:08.718957"
+  },
+  "22ebd8d9-c053-423d-b1e3-a2623a8cae0a": {
+    "id": "22ebd8d9-c053-423d-b1e3-a2623a8cae0a",
+    "filename": "34771.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/22ebd8d9-c053-423d-b1e3-a2623a8cae0a.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:09.282594"
+  },
+  "c9ac3dcb-fccd-4ada-ab1f-9c73188c2f60": {
+    "id": "c9ac3dcb-fccd-4ada-ab1f-9c73188c2f60",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_0.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.654669",
+    "source_video": "19923.mp4",
+    "frame_index": 0
+  },
+  "9a448a52-44b6-4795-8bfc-43d99bf76dce": {
+    "id": "9a448a52-44b6-4795-8bfc-43d99bf76dce",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_1.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.665388",
+    "source_video": "19923.mp4",
+    "frame_index": 1
+  },
+  "19a6319b-51d3-4b7c-886c-c693362ca366": {
+    "id": "19a6319b-51d3-4b7c-886c-c693362ca366",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_2.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.678443",
+    "source_video": "19923.mp4",
+    "frame_index": 2
+  },
+  "ce473495-d0ab-404f-ab3e-a6b39c509a8d": {
+    "id": "ce473495-d0ab-404f-ab3e-a6b39c509a8d",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_3.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_3.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.694906",
+    "source_video": "19923.mp4",
+    "frame_index": 3
+  },
+  "7f4c87fd-408e-4d69-9dcf-7af4029ff305": {
+    "id": "7f4c87fd-408e-4d69-9dcf-7af4029ff305",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_4.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_4.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.713057",
+    "source_video": "19923.mp4",
+    "frame_index": 4
+  },
+  "20f9eb24-e803-467c-b29b-d85678eb1ed2": {
+    "id": "20f9eb24-e803-467c-b29b-d85678eb1ed2",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_5.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_5.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.735362",
+    "source_video": "19923.mp4",
+    "frame_index": 5
+  },
+  "6c3a8258-9b7f-40b5-bcce-44520299382e": {
+    "id": "6c3a8258-9b7f-40b5-bcce-44520299382e",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_6.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_6.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.756564",
+    "source_video": "19923.mp4",
+    "frame_index": 6
+  },
+  "9948cd8e-0aba-4988-9306-d0457990c3d1": {
+    "id": "9948cd8e-0aba-4988-9306-d0457990c3d1",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_7.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_7.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.791454",
+    "source_video": "19923.mp4",
+    "frame_index": 7
+  },
+  "efe5c3b7-320c-4d59-841f-e50cb0494a93": {
+    "id": "efe5c3b7-320c-4d59-841f-e50cb0494a93",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_8.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_8.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.820843",
+    "source_video": "19923.mp4",
+    "frame_index": 8
+  },
+  "328c9974-ca5d-4dbc-87d2-f5e6cdf5ac51": {
+    "id": "328c9974-ca5d-4dbc-87d2-f5e6cdf5ac51",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_9.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_9.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.838667",
+    "source_video": "19923.mp4",
+    "frame_index": 9
+  },
+  "dd4873a1-f54b-42ab-9640-f0095eb73223": {
+    "id": "dd4873a1-f54b-42ab-9640-f0095eb73223",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_10.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_10.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.863174",
+    "source_video": "19923.mp4",
+    "frame_index": 10
+  },
+  "0961de21-5744-4d1f-b739-483a5ef517d6": {
+    "id": "0961de21-5744-4d1f-b739-483a5ef517d6",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_11.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_11.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.886528",
+    "source_video": "19923.mp4",
+    "frame_index": 11
+  },
+  "88b9739f-e0a0-4c8e-ac20-b147fb0611b6": {
+    "id": "88b9739f-e0a0-4c8e-ac20-b147fb0611b6",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_12.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_12.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.914026",
+    "source_video": "19923.mp4",
+    "frame_index": 12
+  },
+  "0f4d9e3e-0361-4801-b8e6-2ccbcb17ad28": {
+    "id": "0f4d9e3e-0361-4801-b8e6-2ccbcb17ad28",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_13.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_13.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.944076",
+    "source_video": "19923.mp4",
+    "frame_index": 13
+  },
+  "d386d919-7d1a-437f-b5c0-0a2f9e164793": {
+    "id": "d386d919-7d1a-437f-b5c0-0a2f9e164793",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_14.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_14.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.960218",
+    "source_video": "19923.mp4",
+    "frame_index": 14
+  },
+  "96484589-be15-4b7c-b6fb-26fa444466b4": {
+    "id": "96484589-be15-4b7c-b6fb-26fa444466b4",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_15.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_15.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:31.984025",
+    "source_video": "19923.mp4",
+    "frame_index": 15
+  },
+  "a884c3f6-6bcd-4e3a-9364-b1894e4bf14f": {
+    "id": "a884c3f6-6bcd-4e3a-9364-b1894e4bf14f",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_16.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_16.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.009961",
+    "source_video": "19923.mp4",
+    "frame_index": 16
+  },
+  "70a3c167-e80a-4ac5-80e2-502d2c226ee6": {
+    "id": "70a3c167-e80a-4ac5-80e2-502d2c226ee6",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_17.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_17.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.039305",
+    "source_video": "19923.mp4",
+    "frame_index": 17
+  },
+  "468ee8d2-be48-4050-b491-ca1ada8818ac": {
+    "id": "468ee8d2-be48-4050-b491-ca1ada8818ac",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_18.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_18.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.068299",
+    "source_video": "19923.mp4",
+    "frame_index": 18
+  },
+  "4aaf9bca-d1da-4c85-aa2d-c8c8e3dc63c4": {
+    "id": "4aaf9bca-d1da-4c85-aa2d-c8c8e3dc63c4",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_19.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_19.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.091396",
+    "source_video": "19923.mp4",
+    "frame_index": 19
+  },
+  "3f49e871-f9b0-450a-97ad-e92d1ab60699": {
+    "id": "3f49e871-f9b0-450a-97ad-e92d1ab60699",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_20.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_20.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.119945",
+    "source_video": "19923.mp4",
+    "frame_index": 20
+  },
+  "2de4acdc-f3bd-49e5-9146-618bc81e1f93": {
+    "id": "2de4acdc-f3bd-49e5-9146-618bc81e1f93",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_21.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_21.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.155233",
+    "source_video": "19923.mp4",
+    "frame_index": 21
+  },
+  "9882c1d8-9ffe-4217-b764-ec32525f9e84": {
+    "id": "9882c1d8-9ffe-4217-b764-ec32525f9e84",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_22.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_22.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.192308",
+    "source_video": "19923.mp4",
+    "frame_index": 22
+  },
+  "b89bf904-4dbc-43f2-8e7f-3bfb19a752c8": {
+    "id": "b89bf904-4dbc-43f2-8e7f-3bfb19a752c8",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_23.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_23.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.228404",
+    "source_video": "19923.mp4",
+    "frame_index": 23
+  },
+  "84213669-f2b4-4fc4-ba02-9a30cf72ecfa": {
+    "id": "84213669-f2b4-4fc4-ba02-9a30cf72ecfa",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_24.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_24.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.250339",
+    "source_video": "19923.mp4",
+    "frame_index": 24
+  },
+  "7bdb20e5-ad33-4983-bfd8-1efd1b18dcb7": {
+    "id": "7bdb20e5-ad33-4983-bfd8-1efd1b18dcb7",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_25.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_25.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.275926",
+    "source_video": "19923.mp4",
+    "frame_index": 25
+  },
+  "4731f717-6afb-4d00-9d4a-e36150929a64": {
+    "id": "4731f717-6afb-4d00-9d4a-e36150929a64",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_26.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_26.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.303346",
+    "source_video": "19923.mp4",
+    "frame_index": 26
+  },
+  "bc692407-57c6-44f3-8e82-98a62648454e": {
+    "id": "bc692407-57c6-44f3-8e82-98a62648454e",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_27.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_27.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.333419",
+    "source_video": "19923.mp4",
+    "frame_index": 27
+  },
+  "00fdf474-b0b5-4b46-b90b-cbc2b5f9fe10": {
+    "id": "00fdf474-b0b5-4b46-b90b-cbc2b5f9fe10",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_28.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_28.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.367280",
+    "source_video": "19923.mp4",
+    "frame_index": 28
+  },
+  "658ee23b-4d7e-4595-ba29-5aa20a870dcf": {
+    "id": "658ee23b-4d7e-4595-ba29-5aa20a870dcf",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_29.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_29.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.384867",
+    "source_video": "19923.mp4",
+    "frame_index": 29
+  },
+  "3fa611a4-72a7-41d9-a591-d4c18177e8b6": {
+    "id": "3fa611a4-72a7-41d9-a591-d4c18177e8b6",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_30.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_30.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.409554",
+    "source_video": "19923.mp4",
+    "frame_index": 30
+  },
+  "d6642a5b-60a0-4c7e-b12c-08ad63922087": {
+    "id": "d6642a5b-60a0-4c7e-b12c-08ad63922087",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_31.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_31.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.434245",
+    "source_video": "19923.mp4",
+    "frame_index": 31
+  },
+  "7bd4981c-61af-4254-9f2d-32ed91e88616": {
+    "id": "7bd4981c-61af-4254-9f2d-32ed91e88616",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_32.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_32.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.462116",
+    "source_video": "19923.mp4",
+    "frame_index": 32
+  },
+  "a4156cd7-f02d-4ac9-8b50-d35f220ba9ac": {
+    "id": "a4156cd7-f02d-4ac9-8b50-d35f220ba9ac",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_33.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_33.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.494890",
+    "source_video": "19923.mp4",
+    "frame_index": 33
+  },
+  "e533fc22-17fe-403e-a69e-847bfd13a774": {
+    "id": "e533fc22-17fe-403e-a69e-847bfd13a774",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_34.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_34.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.519602",
+    "source_video": "19923.mp4",
+    "frame_index": 34
+  },
+  "9cb9323f-7702-44ed-910b-90c1c1a8ed8e": {
+    "id": "9cb9323f-7702-44ed-910b-90c1c1a8ed8e",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_35.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_35.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.543552",
+    "source_video": "19923.mp4",
+    "frame_index": 35
+  },
+  "66f97ec4-2356-4231-95c6-26a3b5ab26be": {
+    "id": "66f97ec4-2356-4231-95c6-26a3b5ab26be",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_36.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_36.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.570672",
+    "source_video": "19923.mp4",
+    "frame_index": 36
+  },
+  "2ddc797f-2773-4b5f-b00f-2b13cb93b176": {
+    "id": "2ddc797f-2773-4b5f-b00f-2b13cb93b176",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_37.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_37.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.599016",
+    "source_video": "19923.mp4",
+    "frame_index": 37
+  },
+  "332140d4-c3da-4177-9ea4-f7e68a986b05": {
+    "id": "332140d4-c3da-4177-9ea4-f7e68a986b05",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_38.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_38.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.633056",
+    "source_video": "19923.mp4",
+    "frame_index": 38
+  },
+  "040bd6b8-bfe0-4a45-9e72-06ca690d0c7b": {
+    "id": "040bd6b8-bfe0-4a45-9e72-06ca690d0c7b",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_39.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_39.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.654102",
+    "source_video": "19923.mp4",
+    "frame_index": 39
+  },
+  "6fa2a897-a567-4076-b5ae-585630f588e0": {
+    "id": "6fa2a897-a567-4076-b5ae-585630f588e0",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_40.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_40.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.675563",
+    "source_video": "19923.mp4",
+    "frame_index": 40
+  },
+  "6bbff21f-f708-45bb-821c-050f6966fb8a": {
+    "id": "6bbff21f-f708-45bb-821c-050f6966fb8a",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_41.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_41.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.700277",
+    "source_video": "19923.mp4",
+    "frame_index": 41
+  },
+  "ba49156c-ffec-425e-bf03-8d867de3b26b": {
+    "id": "ba49156c-ffec-425e-bf03-8d867de3b26b",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_42.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_42.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.733910",
+    "source_video": "19923.mp4",
+    "frame_index": 42
+  },
+  "69aaedbd-3c38-4736-a12b-0041780cd8fc": {
+    "id": "69aaedbd-3c38-4736-a12b-0041780cd8fc",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_43.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_43.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.767133",
+    "source_video": "19923.mp4",
+    "frame_index": 43
+  },
+  "5ca690c2-9a44-4922-9faf-f44812c3cb7d": {
+    "id": "5ca690c2-9a44-4922-9faf-f44812c3cb7d",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_44.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_44.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.787811",
+    "source_video": "19923.mp4",
+    "frame_index": 44
+  },
+  "7b968068-53a2-453f-b729-3de6a5cf5527": {
+    "id": "7b968068-53a2-453f-b729-3de6a5cf5527",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_45.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_45.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.816927",
+    "source_video": "19923.mp4",
+    "frame_index": 45
+  },
+  "c5ca677f-f2cc-418e-95c3-651e579039dc": {
+    "id": "c5ca677f-f2cc-418e-95c3-651e579039dc",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_46.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_46.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.841934",
+    "source_video": "19923.mp4",
+    "frame_index": 46
+  },
+  "1512b767-0262-4959-92be-d5ae27238a58": {
+    "id": "1512b767-0262-4959-92be-d5ae27238a58",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_47.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_47.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.872355",
+    "source_video": "19923.mp4",
+    "frame_index": 47
+  },
+  "5c617879-6474-4460-a9b0-1bf5e08b3e46": {
+    "id": "5c617879-6474-4460-a9b0-1bf5e08b3e46",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_48.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_48.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.905035",
+    "source_video": "19923.mp4",
+    "frame_index": 48
+  },
+  "0f80b3fd-2012-4b65-a3dc-7e735eff4991": {
+    "id": "0f80b3fd-2012-4b65-a3dc-7e735eff4991",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_49.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_49.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.929180",
+    "source_video": "19923.mp4",
+    "frame_index": 49
+  },
+  "e353419f-5f74-4c2a-854d-7278113919cb": {
+    "id": "e353419f-5f74-4c2a-854d-7278113919cb",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_50.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_50.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.952504",
+    "source_video": "19923.mp4",
+    "frame_index": 50
+  },
+  "4774ba60-a6ec-42fb-90e8-05ca228b42ff": {
+    "id": "4774ba60-a6ec-42fb-90e8-05ca228b42ff",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_51.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_51.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:32.980128",
+    "source_video": "19923.mp4",
+    "frame_index": 51
+  },
+  "970fc6ba-b9e9-4cbc-9a7d-2c5b34940c1a": {
+    "id": "970fc6ba-b9e9-4cbc-9a7d-2c5b34940c1a",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_52.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_52.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.011345",
+    "source_video": "19923.mp4",
+    "frame_index": 52
+  },
+  "11550f70-1783-436e-af51-38824a542962": {
+    "id": "11550f70-1783-436e-af51-38824a542962",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_53.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_53.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.044574",
+    "source_video": "19923.mp4",
+    "frame_index": 53
+  },
+  "8e22fa77-e187-4540-aaf7-a1963ef5a9a1": {
+    "id": "8e22fa77-e187-4540-aaf7-a1963ef5a9a1",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_54.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_54.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.067742",
+    "source_video": "19923.mp4",
+    "frame_index": 54
+  },
+  "ce387613-8044-4f95-8d5a-8646dfd7cd85": {
+    "id": "ce387613-8044-4f95-8d5a-8646dfd7cd85",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_55.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_55.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.095629",
+    "source_video": "19923.mp4",
+    "frame_index": 55
+  },
+  "977c6d44-c8c6-4837-afb9-b0f2b46d957b": {
+    "id": "977c6d44-c8c6-4837-afb9-b0f2b46d957b",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_56.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_56.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.123622",
+    "source_video": "19923.mp4",
+    "frame_index": 56
+  },
+  "4779bd51-eb54-4792-88e1-fa61c49d6d8b": {
+    "id": "4779bd51-eb54-4792-88e1-fa61c49d6d8b",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_57.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_57.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.155143",
+    "source_video": "19923.mp4",
+    "frame_index": 57
+  },
+  "e2285571-223d-41b0-ab90-ca0aaad53f8f": {
+    "id": "e2285571-223d-41b0-ab90-ca0aaad53f8f",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_58.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_58.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.200001",
+    "source_video": "19923.mp4",
+    "frame_index": 58
+  },
+  "42ea0bd2-e9d3-46c7-937e-6a46d4e8e29f": {
+    "id": "42ea0bd2-e9d3-46c7-937e-6a46d4e8e29f",
+    "filename": "frame_515e6363-c112-46ab-a9db-cc53f0e22e32_59.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/frame_515e6363-c112-46ab-a9db-cc53f0e22e32_59.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:39:33.219270",
+    "source_video": "19923.mp4",
+    "frame_index": 59
+  },
+  "65b809b5-af0c-45a6-8219-4530e915db84": {
+    "id": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "filename": "34770.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/65b809b5-af0c-45a6-8219-4530e915db84.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:14.502305"
+  },
+  "76473032-dd6e-4100-986b-e6d212499e59": {
+    "id": "76473032-dd6e-4100-986b-e6d212499e59",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_0.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.052009",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 0
+  },
+  "296996cf-8834-4c55-b086-5087df57240a": {
+    "id": "296996cf-8834-4c55-b086-5087df57240a",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_1.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.140260",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 1
+  },
+  "866abd79-8482-49f1-8bf6-44ce33799781": {
+    "id": "866abd79-8482-49f1-8bf6-44ce33799781",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_2.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.237540",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 2
+  },
+  "66fe5922-2d8f-4e8b-93a7-096d936e2a3f": {
+    "id": "66fe5922-2d8f-4e8b-93a7-096d936e2a3f",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_3.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_3.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.329936",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 3
+  },
+  "e0bc7035-f546-4b76-bbf3-adfd8ebb064d": {
+    "id": "e0bc7035-f546-4b76-bbf3-adfd8ebb064d",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_4.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_4.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.424608",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 4
+  },
+  "d895d198-e6ce-4a3c-81b0-ed0a4c674f8b": {
+    "id": "d895d198-e6ce-4a3c-81b0-ed0a4c674f8b",
+    "filename": "aug_65b809b5-af0c-45a6-8219-4530e915db84_5.jpg",
+    "filepath": "/workspace/projects/backend/static/annotation/augmented/aug_65b809b5-af0c-45a6-8219-4530e915db84_5.jpg",
+    "annotations": [],
+    "created_at": "2026-06-17T00:42:25.510082",
+    "source": "65b809b5-af0c-45a6-8219-4530e915db84",
+    "augment_index": 5
+  },
+  "1a37a988-9278-4277-a7dc-e4b72b155ea4": {
+    "id": "1a37a988-9278-4277-a7dc-e4b72b155ea4",
+    "filename": "pill_ginseng_contamination_001.png",
+    "filepath": "/workspace/projects/backend/static/annotation/uploads/1a37a988-9278-4277-a7dc-e4b72b155ea4.png",
+    "annotations": [],
+    "created_at": "2026-06-18T15:00:24.618837"
+  },
+  "534154f3-80ee-46d0-b08b-126bdbf65237": {
+    "id": "534154f3-80ee-46d0-b08b-126bdbf65237",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\534154f3-80ee-46d0-b08b-126bdbf65237.png",
+    "annotations": [],
+    "created_at": "2026-06-26T11:37:10.078111"
+  },
+  "cdf4551c-928a-4f09-9825-07a27bbd6595": {
+    "id": "cdf4551c-928a-4f09-9825-07a27bbd6595",
+    "filename": "OFCA-OpenHarmony\u8ba4\u8bc1.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\cdf4551c-928a-4f09-9825-07a27bbd6595.png",
+    "annotations": [],
+    "created_at": "2026-06-26T11:43:46.108955"
+  },
+  "b5d6dfce-ce73-4a4e-ac3f-acc0fcf763c1": {
+    "id": "b5d6dfce-ce73-4a4e-ac3f-acc0fcf763c1",
+    "filename": "aug_cdf4551c-928a-4f09-9825-07a27bbd6595_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cdf4551c-928a-4f09-9825-07a27bbd6595_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-26T11:43:54.356391",
+    "source": "cdf4551c-928a-4f09-9825-07a27bbd6595",
+    "augment_index": 0
+  },
+  "dde85c67-51d2-40d6-b6ea-d06122b36dc7": {
+    "id": "dde85c67-51d2-40d6-b6ea-d06122b36dc7",
+    "filename": "aug_cdf4551c-928a-4f09-9825-07a27bbd6595_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cdf4551c-928a-4f09-9825-07a27bbd6595_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-26T11:43:54.375907",
+    "source": "cdf4551c-928a-4f09-9825-07a27bbd6595",
+    "augment_index": 1
+  },
+  "d9b4fee1-1125-4c0d-9c07-99da4f93bea2": {
+    "id": "d9b4fee1-1125-4c0d-9c07-99da4f93bea2",
+    "filename": "aug_cdf4551c-928a-4f09-9825-07a27bbd6595_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cdf4551c-928a-4f09-9825-07a27bbd6595_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-26T11:43:54.390228",
+    "source": "cdf4551c-928a-4f09-9825-07a27bbd6595",
+    "augment_index": 2
+  },
+  "12434f4f-27e8-4a67-b6ba-72c4dc07d658": {
+    "id": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\12434f4f-27e8-4a67-b6ba-72c4dc07d658.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:34.047124"
+  },
+  "d6d3334d-dfbb-4e1a-9fc1-64bb5ac65047": {
+    "id": "d6d3334d-dfbb-4e1a-9fc1-64bb5ac65047",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:38.277335",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 0
+  },
+  "1261810e-56cc-454d-867d-f0d1bd06e054": {
+    "id": "1261810e-56cc-454d-867d-f0d1bd06e054",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:38.299161",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 1
+  },
+  "cc62deab-a778-46e7-af2e-27c4bb1f8a98": {
+    "id": "cc62deab-a778-46e7-af2e-27c4bb1f8a98",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:38.324706",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 2
+  },
+  "f9a0c6dd-3aac-454f-adc3-ea7b44e7a73d": {
+    "id": "f9a0c6dd-3aac-454f-adc3-ea7b44e7a73d",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:57.475462",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 0
+  },
+  "9b5386ff-9daf-4115-bff2-1c6ce9943dbd": {
+    "id": "9b5386ff-9daf-4115-bff2-1c6ce9943dbd",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:57.545126",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 1
+  },
+  "b9408fb7-0daa-48fe-b983-c55c6277f13e": {
+    "id": "b9408fb7-0daa-48fe-b983-c55c6277f13e",
+    "filename": "aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_12434f4f-27e8-4a67-b6ba-72c4dc07d658_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:47:57.609059",
+    "source": "12434f4f-27e8-4a67-b6ba-72c4dc07d658",
+    "augment_index": 2
+  },
+  "7b0e3092-8d11-4ca2-ac28-247dde702d8a": {
+    "id": "7b0e3092-8d11-4ca2-ac28-247dde702d8a",
+    "filename": "aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:48:20.087868",
+    "source": "cc62deab-a778-46e7-af2e-27c4bb1f8a98",
+    "augment_index": 0
+  },
+  "c3027b47-cc7f-4ec6-bade-a9d4e5a09b58": {
+    "id": "c3027b47-cc7f-4ec6-bade-a9d4e5a09b58",
+    "filename": "aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:48:20.141226",
+    "source": "cc62deab-a778-46e7-af2e-27c4bb1f8a98",
+    "augment_index": 1
+  },
+  "03660346-01e2-466c-8da4-5ac9508dfd2d": {
+    "id": "03660346-01e2-466c-8da4-5ac9508dfd2d",
+    "filename": "aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_cc62deab-a778-46e7-af2e-27c4bb1f8a98_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:48:20.188747",
+    "source": "cc62deab-a778-46e7-af2e-27c4bb1f8a98",
+    "augment_index": 2
+  },
+  "84764901-294e-4d87-a013-0844d0277a36": {
+    "id": "84764901-294e-4d87-a013-0844d0277a36",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\84764901-294e-4d87-a013-0844d0277a36.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:48:54.425198"
+  },
+  "c2300044-2af4-4c79-bf8c-bc34c23becad": {
+    "id": "c2300044-2af4-4c79-bf8c-bc34c23becad",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\c2300044-2af4-4c79-bf8c-bc34c23becad.png",
+    "annotations": [],
+    "created_at": "2026-06-27T12:49:25.762530"
+  },
+  "356dfd7e-fe07-4f39-ba06-e6c0c2095635": {
+    "id": "356dfd7e-fe07-4f39-ba06-e6c0c2095635",
+    "filename": "aug_c2300044-2af4-4c79-bf8c-bc34c23becad_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c2300044-2af4-4c79-bf8c-bc34c23becad_0.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:49:29.542839",
+    "source": "c2300044-2af4-4c79-bf8c-bc34c23becad",
+    "augment_index": 0
+  },
+  "5acd2780-846e-46fb-9972-faa2dd5d9e56": {
+    "id": "5acd2780-846e-46fb-9972-faa2dd5d9e56",
+    "filename": "aug_c2300044-2af4-4c79-bf8c-bc34c23becad_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c2300044-2af4-4c79-bf8c-bc34c23becad_1.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:49:29.584806",
+    "source": "c2300044-2af4-4c79-bf8c-bc34c23becad",
+    "augment_index": 1
+  },
+  "23f83d77-a7ce-451e-af64-78cf3430ce73": {
+    "id": "23f83d77-a7ce-451e-af64-78cf3430ce73",
+    "filename": "aug_c2300044-2af4-4c79-bf8c-bc34c23becad_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c2300044-2af4-4c79-bf8c-bc34c23becad_2.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T12:49:29.616612",
+    "source": "c2300044-2af4-4c79-bf8c-bc34c23becad",
+    "augment_index": 2
+  },
+  "f8c1fa6c-2b16-4419-b319-d016051b01b8": {
+    "id": "f8c1fa6c-2b16-4419-b319-d016051b01b8",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\f8c1fa6c-2b16-4419-b319-d016051b01b8.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:12:21.104374"
+  },
+  "09a299a1-57a6-4463-9c7c-b9f883c543f3": {
+    "id": "09a299a1-57a6-4463-9c7c-b9f883c543f3",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\09a299a1-57a6-4463-9c7c-b9f883c543f3.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T14:16:24.059426"
+  },
+  "4310875b-08ad-468c-bbb3-e5a4a6be90b6": {
+    "id": "4310875b-08ad-468c-bbb3-e5a4a6be90b6",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\4310875b-08ad-468c-bbb3-e5a4a6be90b6.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:17:37.672593"
+  },
+  "ee87dedc-5a3c-4096-b16c-a78a1f4279e8": {
+    "id": "ee87dedc-5a3c-4096-b16c-a78a1f4279e8",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\ee87dedc-5a3c-4096-b16c-a78a1f4279e8.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:20:31.571308"
+  },
+  "93ebfa86-76c5-4a9b-a3b5-a9a6b7847b21": {
+    "id": "93ebfa86-76c5-4a9b-a3b5-a9a6b7847b21",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\93ebfa86-76c5-4a9b-a3b5-a9a6b7847b21.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:23:08.223070"
+  },
+  "bd19a498-962d-46f4-8f8b-697cefd20042": {
+    "id": "bd19a498-962d-46f4-8f8b-697cefd20042",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\bd19a498-962d-46f4-8f8b-697cefd20042.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T14:26:57.579133"
+  },
+  "1417198e-1525-42cd-af31-09dbdf6c46a3": {
+    "id": "1417198e-1525-42cd-af31-09dbdf6c46a3",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\1417198e-1525-42cd-af31-09dbdf6c46a3.jpg",
+    "annotations": [],
+    "created_at": "2026-06-27T14:31:13.048186"
+  },
+  "114a71e7-ba1e-42bb-a0b7-2696b93f2756": {
+    "id": "114a71e7-ba1e-42bb-a0b7-2696b93f2756",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\114a71e7-ba1e-42bb-a0b7-2696b93f2756.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:36:07.942000"
+  },
+  "c55a4929-5d05-4767-8cdb-56ee1bcea2ca": {
+    "id": "c55a4929-5d05-4767-8cdb-56ee1bcea2ca",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\c55a4929-5d05-4767-8cdb-56ee1bcea2ca.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:43:03.011779"
+  },
+  "7bb121fa-1acc-48e8-a325-483166302b26": {
+    "id": "7bb121fa-1acc-48e8-a325-483166302b26",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\7bb121fa-1acc-48e8-a325-483166302b26.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:47:11.946482"
+  },
+  "0d601c22-4645-4c95-86b5-e77e975eef12": {
+    "id": "0d601c22-4645-4c95-86b5-e77e975eef12",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\0d601c22-4645-4c95-86b5-e77e975eef12.png",
+    "annotations": [],
+    "created_at": "2026-06-27T14:50:00.775264"
+  },
+  "5ed9b3de-62ed-4899-bcde-9421a0c9fc77": {
+    "id": "5ed9b3de-62ed-4899-bcde-9421a0c9fc77",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\5ed9b3de-62ed-4899-bcde-9421a0c9fc77.png",
+    "annotations": [],
+    "created_at": "2026-07-01T09:48:57.824622"
+  },
+  "5be86275-57ff-4b9d-8306-986ee0db6f75": {
+    "id": "5be86275-57ff-4b9d-8306-986ee0db6f75",
+    "filename": "pill_ginseng_contamination_006.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\5be86275-57ff-4b9d-8306-986ee0db6f75.png",
+    "annotations": [],
+    "created_at": "2026-07-02T17:10:48.338834"
+  },
+  "f6a35170-736d-4ccf-a175-ca6ffb2f648f": {
+    "id": "f6a35170-736d-4ccf-a175-ca6ffb2f648f",
+    "filename": "pill_ginseng_contamination_002.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\f6a35170-736d-4ccf-a175-ca6ffb2f648f.png",
+    "annotations": [],
+    "created_at": "2026-07-02T17:11:15.575578"
+  },
+  "ac6b531a-7c69-493a-904c-bd16946f9ee9": {
+    "id": "ac6b531a-7c69-493a-904c-bd16946f9ee9",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\ac6b531a-7c69-493a-904c-bd16946f9ee9.png",
+    "annotations": [
+      {
+        "type": "rect",
+        "categoryId": 0,
+        "x": 140.72136222910217,
+        "y": 220.30747453520607,
+        "width": 640.3467492260062,
+        "height": 897.2600909850914,
+        "points": null
+      }
+    ],
+    "created_at": "2026-07-03T09:19:23.358246",
+    "updated_at": "2026-07-03T09:19:33.021606"
+  },
+  "db82ba3e-3055-411b-bd9e-bd36f55b0acd": {
+    "id": "db82ba3e-3055-411b-bd9e-bd36f55b0acd",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\db82ba3e-3055-411b-bd9e-bd36f55b0acd.png",
+    "annotations": [],
+    "created_at": "2026-07-03T09:19:51.818678"
+  },
+  "bafa8fd5-5031-4070-9c90-a7f3070ee23e": {
+    "id": "bafa8fd5-5031-4070-9c90-a7f3070ee23e",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\bafa8fd5-5031-4070-9c90-a7f3070ee23e.png",
+    "annotations": [],
+    "created_at": "2026-07-03T09:20:10.717098"
+  },
+  "9c986676-e309-47d7-a16a-054a0e81ad74": {
+    "id": "9c986676-e309-47d7-a16a-054a0e81ad74",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\9c986676-e309-47d7-a16a-054a0e81ad74.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T09:47:36.003128"
+  },
+  "63f8a4e9-3594-4134-aade-50f3c43d513e": {
+    "id": "63f8a4e9-3594-4134-aade-50f3c43d513e",
+    "filename": "b_104a000671c418156335006213e0edd4.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\63f8a4e9-3594-4134-aade-50f3c43d513e.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T09:48:04.305395"
+  },
+  "d6e3e6b6-5cc3-41d4-885c-fc657c01835e": {
+    "id": "d6e3e6b6-5cc3-41d4-885c-fc657c01835e",
+    "filename": "pill_ginseng_contamination_298.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d6e3e6b6-5cc3-41d4-885c-fc657c01835e.png",
+    "annotations": [],
+    "created_at": "2026-07-04T13:40:11.286885"
+  },
+  "750f4318-2c31-416f-b920-b9b64aa3a084": {
+    "id": "750f4318-2c31-416f-b920-b9b64aa3a084",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\750f4318-2c31-416f-b920-b9b64aa3a084.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T13:45:59.296437"
+  },
+  "d8e33459-9953-4d0e-9392-5de33154398e": {
+    "id": "d8e33459-9953-4d0e-9392-5de33154398e",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d8e33459-9953-4d0e-9392-5de33154398e.png",
+    "annotations": [],
+    "created_at": "2026-07-04T13:54:18.737554"
+  },
+  "8a2ee11b-f857-47ab-9e0f-349312e08172": {
+    "id": "8a2ee11b-f857-47ab-9e0f-349312e08172",
+    "filename": "63c949936268eeb58eebaa546763f961.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\8a2ee11b-f857-47ab-9e0f-349312e08172.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T14:03:31.876147"
+  },
+  "c94e9e18-8b2e-469f-8dca-2099cd009aed": {
+    "id": "c94e9e18-8b2e-469f-8dca-2099cd009aed",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\c94e9e18-8b2e-469f-8dca-2099cd009aed.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:03:35.199015"
+  },
+  "d2afc27d-4808-430f-b2a4-cad72cefedee": {
+    "id": "d2afc27d-4808-430f-b2a4-cad72cefedee",
+    "filename": "d99be961a183d598e43bb6159467a500.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d2afc27d-4808-430f-b2a4-cad72cefedee.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:11:35.726279"
+  },
+  "9244ff58-b77b-487c-8478-8ea0673597e4": {
+    "id": "9244ff58-b77b-487c-8478-8ea0673597e4",
+    "filename": "QQ_1782462550212.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\9244ff58-b77b-487c-8478-8ea0673597e4.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:11:35.758207"
+  },
+  "d2701f63-f2bf-4e67-927d-de3e488c7218": {
+    "id": "d2701f63-f2bf-4e67-927d-de3e488c7218",
+    "filename": "\u7535\u8111\u58c1\u7eb8 \u6cbb\u6108\u7bc7-219\u30104k\u8d85\u6e05\u3011_2_\u6cbb\u6108_\u6765\u81ea\u5c0f\u7ea2\u4e66\u7f51\u9875\u7248.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d2701f63-f2bf-4e67-927d-de3e488c7218.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T14:11:35.773980"
+  },
+  "20fe40a1-cb18-4325-8e9a-21a8a72aafd5": {
+    "id": "20fe40a1-cb18-4325-8e9a-21a8a72aafd5",
+    "filename": "aug_d2afc27d-4808-430f-b2a4-cad72cefedee_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_d2afc27d-4808-430f-b2a4-cad72cefedee_0.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T14:12:39.151762",
+    "source": "d2afc27d-4808-430f-b2a4-cad72cefedee",
+    "augment_index": 0
+  },
+  "c74c8d42-032f-4d73-866d-25050b6f0b69": {
+    "id": "c74c8d42-032f-4d73-866d-25050b6f0b69",
+    "filename": "aug_d2afc27d-4808-430f-b2a4-cad72cefedee_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_d2afc27d-4808-430f-b2a4-cad72cefedee_1.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T14:12:39.191721",
+    "source": "d2afc27d-4808-430f-b2a4-cad72cefedee",
+    "augment_index": 1
+  },
+  "2b8a1319-113c-4986-b3e2-39222249b1ed": {
+    "id": "2b8a1319-113c-4986-b3e2-39222249b1ed",
+    "filename": "aug_d2afc27d-4808-430f-b2a4-cad72cefedee_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_d2afc27d-4808-430f-b2a4-cad72cefedee_2.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T14:12:39.229245",
+    "source": "d2afc27d-4808-430f-b2a4-cad72cefedee",
+    "augment_index": 2
+  },
+  "f2f7f38e-0bc2-438f-87f3-f2075efae169": {
+    "id": "f2f7f38e-0bc2-438f-87f3-f2075efae169",
+    "filename": "pill_ginseng_crack_001.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\f2f7f38e-0bc2-438f-87f3-f2075efae169.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.305810"
+  },
+  "d4fad724-b513-48c4-9997-9345686cd25e": {
+    "id": "d4fad724-b513-48c4-9997-9345686cd25e",
+    "filename": "pill_ginseng_crack_002.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d4fad724-b513-48c4-9997-9345686cd25e.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.321667"
+  },
+  "2e049a54-1df9-4798-8114-4d2005fb1cef": {
+    "id": "2e049a54-1df9-4798-8114-4d2005fb1cef",
+    "filename": "pill_ginseng_crack_003.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\2e049a54-1df9-4798-8114-4d2005fb1cef.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.337177"
+  },
+  "d5701369-61fc-4ef1-a0ad-32c9c0c5e576": {
+    "id": "d5701369-61fc-4ef1-a0ad-32c9c0c5e576",
+    "filename": "pill_ginseng_crack_004.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\d5701369-61fc-4ef1-a0ad-32c9c0c5e576.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.353133"
+  },
+  "b090d4b4-faf3-4f47-9d45-bf9df8f72287": {
+    "id": "b090d4b4-faf3-4f47-9d45-bf9df8f72287",
+    "filename": "pill_ginseng_crack_006.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\b090d4b4-faf3-4f47-9d45-bf9df8f72287.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.370083"
+  },
+  "782774d2-3668-4721-b08e-0fe15b8f4cf9": {
+    "id": "782774d2-3668-4721-b08e-0fe15b8f4cf9",
+    "filename": "pill_ginseng_crack_007.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\782774d2-3668-4721-b08e-0fe15b8f4cf9.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.385108"
+  },
+  "63ec5be9-6801-47ac-8e9e-10ba957d56ef": {
+    "id": "63ec5be9-6801-47ac-8e9e-10ba957d56ef",
+    "filename": "pill_ginseng_crack_008.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\63ec5be9-6801-47ac-8e9e-10ba957d56ef.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.400275"
+  },
+  "96e9aa3a-c5ce-4842-a467-5407d6c0108b": {
+    "id": "96e9aa3a-c5ce-4842-a467-5407d6c0108b",
+    "filename": "pill_ginseng_crack_009.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\96e9aa3a-c5ce-4842-a467-5407d6c0108b.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.414759"
+  },
+  "62b7f2a5-c68a-4942-836f-e348b790152a": {
+    "id": "62b7f2a5-c68a-4942-836f-e348b790152a",
+    "filename": "pill_ginseng_crack_011.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\62b7f2a5-c68a-4942-836f-e348b790152a.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.430513"
+  },
+  "18fccc47-3a90-4c54-9b87-365901530532": {
+    "id": "18fccc47-3a90-4c54-9b87-365901530532",
+    "filename": "pill_ginseng_crack_013.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\18fccc47-3a90-4c54-9b87-365901530532.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.446198"
+  },
+  "5b0eb141-5db0-4fbd-ac87-13fb79382df2": {
+    "id": "5b0eb141-5db0-4fbd-ac87-13fb79382df2",
+    "filename": "pill_ginseng_crack_012.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\5b0eb141-5db0-4fbd-ac87-13fb79382df2.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.462400"
+  },
+  "06e1872a-cc9f-4f81-9f60-154d11ceab62": {
+    "id": "06e1872a-cc9f-4f81-9f60-154d11ceab62",
+    "filename": "pill_ginseng_crack_014.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\06e1872a-cc9f-4f81-9f60-154d11ceab62.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:40:52.479279"
+  },
+  "ae16ce8c-0954-4d4f-bc8b-17d4ffeebff7": {
+    "id": "ae16ce8c-0954-4d4f-bc8b-17d4ffeebff7",
+    "filename": "pill_ginseng_crack_007.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\ae16ce8c-0954-4d4f-bc8b-17d4ffeebff7.png",
+    "annotations": [],
+    "created_at": "2026-07-04T14:41:09.804791"
+  },
+  "9b3b533f-4b31-41ba-8b74-7f2df5e88e0f": {
+    "id": "9b3b533f-4b31-41ba-8b74-7f2df5e88e0f",
+    "filename": "pill_ginseng_crack_002.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\9b3b533f-4b31-41ba-8b74-7f2df5e88e0f.png",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:41.137326"
+  },
+  "81e42263-f8e9-43f6-b3bb-6ec823d3e57a": {
+    "id": "81e42263-f8e9-43f6-b3bb-6ec823d3e57a",
+    "filename": "pill_ginseng_crack_001.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\81e42263-f8e9-43f6-b3bb-6ec823d3e57a.png",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:41.154766"
+  },
+  "c1156a0a-b0db-458a-a671-f7929a8f166a": {
+    "id": "c1156a0a-b0db-458a-a671-f7929a8f166a",
+    "filename": "pill_ginseng_crack_003.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\c1156a0a-b0db-458a-a671-f7929a8f166a.png",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:41.169707"
+  },
+  "33f86d75-ba1b-4ec4-b108-9f50c022bdba": {
+    "id": "33f86d75-ba1b-4ec4-b108-9f50c022bdba",
+    "filename": "aug_c1156a0a-b0db-458a-a671-f7929a8f166a_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c1156a0a-b0db-458a-a671-f7929a8f166a_0.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:51.792782",
+    "source": "c1156a0a-b0db-458a-a671-f7929a8f166a",
+    "augment_index": 0
+  },
+  "a1bde22e-f7fa-497d-99b9-3127fed107e5": {
+    "id": "a1bde22e-f7fa-497d-99b9-3127fed107e5",
+    "filename": "aug_c1156a0a-b0db-458a-a671-f7929a8f166a_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c1156a0a-b0db-458a-a671-f7929a8f166a_1.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:51.802716",
+    "source": "c1156a0a-b0db-458a-a671-f7929a8f166a",
+    "augment_index": 1
+  },
+  "175aa6ec-3f0d-4b0d-8453-a154e1be7a5f": {
+    "id": "175aa6ec-3f0d-4b0d-8453-a154e1be7a5f",
+    "filename": "aug_c1156a0a-b0db-458a-a671-f7929a8f166a_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_c1156a0a-b0db-458a-a671-f7929a8f166a_2.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:07:51.811955",
+    "source": "c1156a0a-b0db-458a-a671-f7929a8f166a",
+    "augment_index": 2
+  },
+  "23c7342a-16ae-48b2-bcd2-1a80c9cb0500": {
+    "id": "23c7342a-16ae-48b2-bcd2-1a80c9cb0500",
+    "filename": "pill_ginseng_contamination_007.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\23c7342a-16ae-48b2-bcd2-1a80c9cb0500.png",
+    "annotations": [],
+    "created_at": "2026-07-04T15:09:15.477753"
+  },
+  "b1b18539-f760-4385-86f2-540a2e136eb7": {
+    "id": "b1b18539-f760-4385-86f2-540a2e136eb7",
+    "filename": "pill_ginseng_contamination_006.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\b1b18539-f760-4385-86f2-540a2e136eb7.png",
+    "annotations": [
+      {
+        "type": "rect",
+        "categoryId": 0,
+        "x": 457.6465148925781,
+        "y": 181.77296447753906,
+        "width": 42.779052734375,
+        "height": 25.826278686523438,
+        "points": null
+      }
+    ],
+    "created_at": "2026-07-04T15:09:15.492373",
+    "updated_at": "2026-07-04T15:09:41.343241"
+  },
+  "277a599a-d6a1-4995-be8c-c4ab6b9b3f6f": {
+    "id": "277a599a-d6a1-4995-be8c-c4ab6b9b3f6f",
+    "filename": "pill_ginseng_contamination_012.png",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\uploads\\277a599a-d6a1-4995-be8c-c4ab6b9b3f6f.png",
+    "annotations": [],
+    "created_at": "2026-07-04T15:09:15.510117"
+  },
+  "7aad6f31-8089-4f11-a3db-912c54499ea6": {
+    "id": "7aad6f31-8089-4f11-a3db-912c54499ea6",
+    "filename": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_0.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_0.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:09:22.540315",
+    "source": "b1b18539-f760-4385-86f2-540a2e136eb7",
+    "augment_index": 0
+  },
+  "01cc1450-96d1-4342-a183-b6d4185cdd13": {
+    "id": "01cc1450-96d1-4342-a183-b6d4185cdd13",
+    "filename": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_1.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_1.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:09:22.547711",
+    "source": "b1b18539-f760-4385-86f2-540a2e136eb7",
+    "augment_index": 1
+  },
+  "76f2e553-eb10-4626-8be5-ba606e92eabf": {
+    "id": "76f2e553-eb10-4626-8be5-ba606e92eabf",
+    "filename": "aug_b1b18539-f760-4385-86f2-540a2e136eb7_2.jpg",
+    "filepath": "C:\\Users\\35644\\Desktop\\bysj0626\\backend\\static\\annotation\\augmented\\aug_b1b18539-f760-4385-86f2-540a2e136eb7_2.jpg",
+    "annotations": [],
+    "created_at": "2026-07-04T15:09:22.556969",
+    "source": "b1b18539-f760-4385-86f2-540a2e136eb7",
+    "augment_index": 2
+  }
+}
